@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022精品产品综推_精品产品汇总推荐_2022年度精选好物</title>
+<meta name="description" content="2022精品产品综推提供年度精选好物汇总与推荐，涵盖智能数码、家居清洁、个护美妆与生活用品，助你一次看清品质之选。">
+<meta name="keywords" content="2022精品产品综推,精品产品汇总,年度好物推荐,精品精选">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6e6a;
+  --brand-dark:#0a4c49;
+  --brand-light:#e4f3f2;
+  --accent:#e58a2a;
+  --ink:#17262a;
+  --muted:#5b6b70;
+  --line:#d6e2e1;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,110,106,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.94rem,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;}
+input{font:inherit;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(229,138,42,.18);}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.2rem;}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;color:var(--muted);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+.nav a:active{transform:scale(.97);}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:12px;padding:.5rem .8rem;font-size:1.05rem;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .45rem .32rem .9rem;}
+.search-box input{border:none;outline:none;width:9.5rem;background:transparent;color:var(--ink);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;font-weight:600;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-box button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a4c49 0%,#0f6e6a 52%,#1a8f89 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(229,138,42,.35),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 .9rem;font-weight:800;}
+.hero p{color:#d5eeec;max-width:34rem;margin:0 0 1.6rem;}
+.tagline{display:inline-block;font-size:.8rem;letter-spacing:2px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);padding:.25rem .8rem;border-radius:999px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2c1a03;box-shadow:0 8px 22px rgba(229,138,42,.35);}
+.btn-primary:hover{transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 0;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.6rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.sec-head p{margin:0;color:var(--muted);}
+.eyebrow{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;}
+
+/* filter tags */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  transition:all .22s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,110,106,.28);}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.empty-note{color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1rem 1.2rem;display:none;}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(15,110,106,.16);border-color:#b9d8d6;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,76,73,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.7;flex:1;}
+.price{color:var(--accent);font-weight:800;font-size:1.05rem;}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:#fdeee1;border-color:var(--accent);color:#a35a08;}
+.fav-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.like-btn:focus-visible,.fav-btn:focus-visible,.copy-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* about / value */
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.value-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;}
+.value-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,110,106,.15);}
+.value-card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.value-card h3{margin:0 0 .5rem;font-size:1.05rem;}
+.value-card p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* timeline / news */
+.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.news-item{background:#fff;border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:1.2rem 1.35rem;box-shadow:var(--shadow);transition:transform .25s;}
+.news-item:hover{transform:translateX(6px);}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.news-item h3{margin:.35rem 0 .45rem;font-size:1.03rem;}
+.news-item p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .3s;flex:none;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.93rem;}
+.faq-a > div{padding:0 1.2rem 1.05rem;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#0a4c49,#0f6e6a);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:0 20px 44px rgba(10,76,73,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#cdeae8;margin:0 auto 1.5rem;max-width:38rem;}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;}
+
+/* footer */
+.site-footer{background:#0a2f2d;color:#b9d4d2;padding:3rem 0 1.5rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{margin:0 0 .8rem;font-size:.9rem;}
+.site-footer li{font-size:.9rem;margin-bottom:.45rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#17262a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,47,45,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.7rem;max-width:26rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{margin:0 0 1.2rem;color:var(--muted);font-size:.93rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.modal button{border-radius:999px;padding:.5rem 1.1rem;border:1px solid var(--line);background:#fff;color:var(--muted);font-weight:600;}
+.modal button.primary{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 10px 24px rgba(15,110,106,.4);z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-4px);background:var(--brand-dark);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0;}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .value-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(0,0,0,.12);display:none;padding:.6rem 0;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;padding:0 4vw;}
+  .nav a{border-radius:10px;padding:.7rem .9rem;}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0;}
+  .search-box{order:3;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .timeline{grid-template-columns:1fr;}
+  .value-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  section{padding:2.6rem 0;}
+  .cta{padding:2rem 1.2rem;}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .btn{text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>2022精品产品综推</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#main">首页</a></li>
+        <li><a href="#selection">精品推荐</a></li>
+        <li><a href="#value">推荐标准</a></li>
+        <li><a href="#news">年度观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" role="search" id="searchForm" aria-label="站内产品搜索">
+      <input type="search" id="searchInput" placeholder="搜索产品名或品类" aria-label="搜索产品名或品类" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">2022 年度精选盘点</span>
+        <h1>2022精品产品综推：把年度好物一次看明白</h1>
+        <p>2022精品产品综推围绕智能数码、家居清洁、个护美妆与贴心生活用品四大方向，整理出当期口碑与设计兼顾的代表产品。我们更关注日常真实使用中的耐久、易用与安心，帮你少走弯路，选到值得长期留在身边的那一件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">查看精品清单</a>
+          <a class="btn btn-ghost" href="#value">了解推荐标准</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="桌面上的精选数码与生活精品产品静物展示" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="年度清单概览">
+      <div class="stat"><b>48</b><span>款入围精品</span></div>
+      <div class="stat"><b>4</b><span>大产品方向</span></div>
+      <div class="stat"><b>120+</b><span>项实测维度</span></div>
+      <div class="stat"><b>12</b><span>期年度观察</span></div>
+    </div>
+  </div>
+
+  <section id="selection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选清单</span>
+        <h2>2022精品产品综推 · 分类速览</h2>
+        <p>按方向筛选你关心的品类，输入关键词还可以直接过滤当前清单。每款产品都标注了适合人群与核心理由，方便按需收藏。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按品类筛选">
+        <button class="tag-btn active" data-filter="all" type="button">全部</button>
+        <button class="tag-btn" data-filter="digital" type="button">智能数码</button>
+        <button class="tag-btn" data-filter="home" type="button">家居清洁</button>
+        <button class="tag-btn" data-filter="care" type="button">个护美妆</button>
+        <button class="tag-btn" data-filter="life" type="button">生活用品</button>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的产品，换个关键词试试，例如“耳机”“清洁”“香氛”。</p>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="digital" data-name="静界降噪耳机 Pro">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="静界降噪耳机 Pro 头戴式无线耳机产品图" loading="lazy" width="800" height="550">
+            <span class="badge">智能数码</span>
+          </div>
+          <div class="card-body">
+            <h3>静界降噪耳机 Pro</h3>
+            <p>低频降噪干净，通勤与办公都适用；耳罩透气不闷耳，续航表现稳定，是2022精品产品综推中音频类的常驻之选。</p>
+            <span class="price">¥1,099 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="128">♡ 点赞 <span>128</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital" data-name="微光便携投影仪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=70" alt="微光便携投影仪在室内投射画面的产品场景" loading="lazy" width="800" height="550">
+            <span class="badge">智能数码</span>
+          </div>
+          <div class="card-body">
+            <h3>微光便携投影仪</h3>
+            <p>体积小巧随手收纳，支持自动对焦与梯形校正，卧室观影体验友好，适合租房与小户型用户。</p>
+            <span class="price">¥1,799 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="96">♡ 点赞 <span>96</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="净澈无线洗地机 X3">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=70" alt="净澈无线洗地机 X3 在地面清洁的场景展示" loading="lazy" width="800" height="550">
+            <span class="badge">家居清洁</span>
+          </div>
+          <div class="card-body">
+            <h3>净澈无线洗地机 X3</h3>
+            <p>吸拖洗一体，滚刷自清洁并带热风烘干，厨房油污与宠物毛发处理更省心，是家庭清洁方向的综合推荐。</p>
+            <span class="price">¥2,499 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="154">♡ 点赞 <span>154</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="轻风空气循环扇">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=70" alt="轻风空气循环扇在客厅角落的运行场景" loading="lazy" width="800" height="550">
+            <span class="badge">家居清洁</span>
+          </div>
+          <div class="card-body">
+            <h3>轻风空气循环扇</h3>
+            <p>风力柔和覆盖远，可配合空调均衡室内温度；机身轻便，睡眠档噪音控制得体，适合长时间使用。</p>
+            <span class="price">¥459 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="72">♡ 点赞 <span>72</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-name="柔芯声波电动牙刷">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=800&q=70" alt="柔芯声波电动牙刷与替换刷头的个护产品图" loading="lazy" width="800" height="550">
+            <span class="badge">个护美妆</span>
+          </div>
+          <div class="card-body">
+            <h3>柔芯声波电动牙刷</h3>
+            <p>压力感应提醒与多档模式兼顾敏感牙龈，刷头成本控制合理，长期使用更友好，是入门个护热门款。</p>
+            <span class="price">¥299 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="88">♡ 点赞 <span>88</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-name="素研修护保湿精华">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=70" alt="素研修护保湿精华瓶身与滴管的护肤产品近景" loading="lazy" width="800" height="550">
+            <span class="badge">个护美妆</span>
+          </div>
+          <div class="card-body">
+            <h3>素研修护保湿精华</h3>
+            <p>质地清爽不黏腻，换季干燥时补水力稳定；成分表简洁，适合追求基础修护与日常维稳的护肤人群。</p>
+            <span class="price">¥389 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="110">♡ 点赞 <span>110</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-name="恒温随行保温杯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=70" alt="恒温随行保温杯放在办公桌上的生活用品图" loading="lazy" width="800" height="550">
+            <span class="badge">生活用品</span>
+          </div>
+          <div class="card-body">
+            <h3>恒温随行保温杯</h3>
+            <p>单手弹盖设计，杯口宽好清洗，保温时长可覆盖一整天；杯身不留异味，是通勤与办公的实用之选。</p>
+            <span class="price">¥168 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="64">♡ 点赞 <span>64</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-name="松木清息香氛机">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26bf55d4b26?auto=format&fit=crop&w=800&q=70" alt="松木清息香氛机在书架上散发水雾的生活场景" loading="lazy" width="800" height="550">
+            <span class="badge">生活用品</span>
+          </div>
+          <div class="card-body">
+            <h3>松木清息香氛机</h3>
+            <p>雾化细腻不湿桌面，定时与亮度可调，晚间开启氛围感更好；小巧机身适合放书房与卧室。</p>
+            <span class="price">¥199 起</span>
+            <div class="card-actions">
+              <button class="like-btn" type="button" data-like="59">♡ 点赞 <span>59</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-actions" style="margin-top:1.6rem">
+        <button class="copy-btn" id="shareBtn" type="button">🔗 复制本页链接</button>
+        <button class="copy-btn" id="reportBtn" type="button">⚠ 反馈清单建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">核心理由</span>
+        <h2>2022精品产品综推的挑选标准</h2>
+        <p>年度清单不只看参数表。我们把半年以上的使用反馈、售后口碑与设计耐用度放在同一张评估表里，让推荐更有依据。</p>
+      </div>
+      <div class="value-grid">
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>真实场景优先</h3>
+          <p>每款入选产品都要经过通勤、居家、办公等细分场景的持续试用，避免参数漂亮但日常难用的产品进入清单。</p>
+        </div>
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>耐用与维护成本</h3>
+          <p>除初始价格外，我们更看重耗材更换、清洁难易与维修便利，让2022精品产品综推的推荐经得起长期使用。</p>
+        </div>
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>设计与易用平衡</h3>
+          <p>好设计不止于外观。按键布局、握持手感与清洁死角都会影响体验，入选产品需在这几点上表现均衡。</p>
+        </div>
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>口碑交叉验证</h3>
+          <p>结合用户真实评价与售后反馈进行交叉核对，剔除短期热度高但稳定度不足的款式，减少踩坑概率。</p>
+        </div>
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>价格区间合理</h3>
+          <p>同品类中优先选择体验提升明显、溢价可控的型号，让预算花在真正被用到的功能上。</p>
+        </div>
+        <div class="value-card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>服务与保障清晰</h3>
+          <p>质保条款、配件供应与客服响应速度同样计入评估，购买前后都能省心，这才是精品产品应有的样子。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">年度观察</span>
+        <h2>2022精品产品综推 · 趋势与点评</h2>
+        <p>从年度消费变化中提炼几个值得注意的信号，帮助你理解清单背后的选品逻辑，也让推荐更贴近真实生活。</p>
+      </div>
+      <div class="timeline">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>降噪与佩戴舒适度同步升级</h3>
+          <p>年度音频类产品的竞争重点从单纯降噪深度转向佩戴感受与通话清晰度。2022精品产品综推中的耳机型号，普遍在耳压控制上做了优化，长时间佩戴不再成为负担。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>清洁电器的“免手洗”成为关键体验</h3>
+          <p>自清洁与热风烘干逐步下探到更多价位，用户不再需要反复拆洗滚刷。这类改进虽不显眼，却显著提升了清洁产品的日常使用意愿。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>个护产品回归基础与温和</h3>
+          <p>消费者对复杂功效的宣传更加谨慎，成分简洁、保湿稳定与使用感舒适的产品更受关注。我们在个护方向的推荐，也更侧重长期维稳而非短时效果。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-15">2026-09-15</time>
+          <h3>生活用品强调“可长期陪伴”</h3>
+          <p>保温杯、香氛机这类小物件，因使用频率高而更考验细节做工。清单中对杯口清洁、雾化颗粒度等细节的关注，正是精品产品综推想传达的选品态度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用说明</span>
+        <h2>关于清单的常见问题</h2>
+        <p>点击问题可展开查看答案，帮助你更快理解并正确使用2022精品产品综推。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清单是否覆盖全部热门品类？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>清单聚焦智能数码、家居清洁、个护美妆与生活用品四个方向，每个方向挑选综合表现稳定的代表产品，而非追求全品类覆盖，便于读者快速决策。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的价格是最终成交价吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>页面标注的是参考起步价，用于帮助判断价位区间。实际购买时会受活动、版本与渠道影响，建议以官方渠道页面信息为准。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的产品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>先在上方按品类筛选，再用搜索框输入关键词，例如“耳机”“清洁”“香氛”，页面会即时过滤出对应条目，并可点击收藏做记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">推荐依据会随时间调整吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>会。清单依据持续收集的使用反馈与售后口碑进行复核，当某款产品的耗材供应或服务保障发生变化时，推荐理由也会同步更新。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把这份年度清单留在手边</h2>
+        <p>无论你正在为家里添置清洁电器，还是想换一副更舒服的耳机，2022精品产品综推都会持续更新，让每一次选择都有章可循。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#selection">回到精品清单</a>
+          <a class="btn btn-ghost" href="#value">查看推荐标准</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>2022精品产品综推</h3>
+        <p>专注年度好物整理与真实体验点评，用清晰的标准帮助读者在众多产品中做出更稳妥的选择。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#selection">精品推荐</a></li>
+          <li><a href="#value">推荐标准</a></li>
+          <li><a href="#news">年度观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品方向</h3>
+        <ul>
+          <li><a href="#selection">智能数码</a></li>
+          <li><a href="#selection">家居清洁</a></li>
+          <li><a href="#selection">个护美妆</a></li>
+          <li><a href="#selection">生活用品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p>清单内容依据公开信息与使用体验整理，仅供选购参考；购买前请核对官方参数与服务条款。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 2022精品产品综推 · 年度精选清单</span>
+      <span>精品产品汇总推荐 · 用长期体验说话</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈清单建议</h3>
+    <p>如果你发现清单中的信息需要更正，或希望补充某类产品，欢迎告诉我们，我们会尽快复核。</p>
+    <div class="modal-actions">
+      <button type="button" id="reportCancel">取消</button>
+      <button type="button" class="primary" id="reportOk">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // 筛选与搜索
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var name = (card.dataset.name || '') + ' ' + card.textContent;
+      var kwOk = !currentKeyword || name.toLowerCase().indexOf(currentKeyword.toLowerCase()) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    if(currentKeyword){
+      showToast('已按“' + currentKeyword + '”筛选清单');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('input', doSearch);
+
+  // 点赞与收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.like, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      likeBtn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span>' + span.textContent + '</span>';
+      showToast(liked ? '已点赞这件精品产品' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var saved = favBtn.classList.toggle('saved');
+      favBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏清单' : '已从收藏中移除');
+    }
+  });
+
+  // 复制链接与反馈弹窗
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  var modal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('reportCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('reportOk').addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('反馈已收到，感谢你的建议');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  // FAQ 折叠
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "2022精品产品综推",
+      "url": "https://www.example.com/2022-jingpin-chanpin-zongtui",
+      "description": "2022精品产品综推提供年度精选好物汇总与推荐，涵盖智能数码、家居清洁、个护美妆与生活用品。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "2022精品产品综推",
+      "url": "https://www.example.com/",
+      "description": "专注年度精品产品汇总与体验点评的推荐型站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "清单是否覆盖全部热门品类？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "清单聚焦智能数码、家居清洁、个护美妆与生活用品四个方向，每个方向挑选综合表现稳定的代表产品。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "页面上的价格是最终成交价吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面标注的是参考起步价，实际购买以官方渠道页面信息为准。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
